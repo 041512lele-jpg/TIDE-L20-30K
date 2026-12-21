@@ -1,0 +1,20 @@
+{
+  "group": "ils",
+  "ils": true,
+  "tan": false,
+  "seed": 42,
+  "steps": 30000,
+  "batch_size": 4,
+  "grad_accum": 1,
+  "resolution": 512,
+  "train_samples": 14573,
+  "learning_rate": 0.0001,
+  "warmup": 500,
+  "save_every": 5000,
+  "gradient_checkpointing": false,
+  "data": "data",
+  "assets": "weights",
+  "root": ".",
+  "cache": "cache512",
+  "annotations": "data/Training_TIDE_Data.zip"
+}
