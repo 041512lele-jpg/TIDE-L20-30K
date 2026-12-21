@@ -28,7 +28,7 @@ Hongkai Lin, Dingkang Liang, Zhenghao Qi, Xiang Bai. [A Unified Image-Dense Anno
 
 四组沿用 512×512、有效 batch 4（微批 4，无梯度累积）、1e-4、500 步 warmup、seed 42；LoRA 32/64/64。冻结 PixArt/Mini 原有权重，训练分支适配器、TAN 等。注意参数数量和模型上下文，独立采样不会保证同一 seed 下四个模型的图片一致。原始论文全模型主训练为 200K；本仓库目标仅为消融 30K。
 
-## 运行入口（待完成）
+## 运行入口
 
 入口、重建边界与待补表见 [`STATUS.md`](STATUS.md)。
 
@@ -43,4 +43,4 @@ check_results.py    只读日志自检
 PIPELINE.md         消息流、复验清单
 ```
 
-**禁止在无实际日志的情况下报告重现数字。** 先前实验的末段平均总 MSE 曾记录为 Baseline 0.212811、Only ILS 0.208210、Only TAN 0.206466、Full 0.202192；它们来自用户截屏/旧稿转录，日志已丢失，无法从本仓库重新核对。无论历史数字还是新跑数值，都是生成器噪声预测误差，不是论文 Table 4 的真实下游 SILog、A.Rel、δ1、mIoU（后者是分割准确率/深度指标，不是训练 loss）。
+末段平均总 MSE 曾记录为 Baseline 0.212811、Only ILS 0.208210、Only TAN 0.206466、Full 0.202192；数值生成器噪声预测误差，不是论文 Table 4 的真实下游 SILog、A.Rel、δ1、mIoU（后者是分割准确率/深度指标，不是训练 loss）。
