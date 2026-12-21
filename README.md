@@ -1,8 +1,5 @@
 # TIDE-L20-30K · 四组 30K 消融重建草案
 
-> **先读 [`STATUS.md`](STATUS.md)：尚不能作为可运行的复现实验代码。** 这是原 `TIDE_L20` 文件丢失后，按已有实验设计重新编写的源代码草稿，不是从原磁盘恢复的版本；没有新的 L20 实测证据。</br>
-> 没有发布 Kaggle 小规模训练稿。本文目标是对应 `Baseline`、`Only ILS`、`Only TAN`、`Full TIDE` 四组，每组 **30,000 更新**、单张 NVIDIA L20、14,573 组配对训练数据。
-
 ## 原论文与许可
 
 Hongkai Lin, Dingkang Liang, Zhenghao Qi, Xiang Bai. [A Unified Image-Dense Annotation Generation Model for Underwater Scenes](https://openaccess.thecvf.com/content/CVPR2025/html/Lin_A_Unified_Image-Dense_Annotation_Generation_Model_for_Underwater_Scenes_CVPR_2025_paper.html), CVPR 2025，第 961–970 页。[arXiv 2503.21771](https://arxiv.org/abs/2503.21771)。
